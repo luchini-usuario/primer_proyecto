@@ -1,2 +1,2 @@
 texto principal
-Esta es una línea extra en la rama1
+Esta es una línea extra en la rama1}
